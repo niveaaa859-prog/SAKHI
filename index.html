@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SAKHI - Empowering Handmade Sellers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font for Title -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Pacifico&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="slider-container">
+
+    <!-- 1️⃣ HOME -->
+    <section class="slide">
+        <h1 class="main-title">🌸 SAKHI</h1>
+        <p>Empowering Handmade Dreams</p>
+        <button onclick="nextSlide()">Get Started</button>
+    </section>
+
+    <!-- 2️⃣ REGISTER -->
+    <section class="slide">
+        <h2>Create Account</h2>
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button onclick="nextSlide()">Continue</button>
+        <button onclick="prevSlide()">Back</button>
+    </section>
+
+    <!-- 3️⃣ DIGITAL TOOLKIT -->
+    <section class="slide">
+
+        <h2>🌸 Digital Toolkit</h2>
+
+        <!-- BRAND NAME GENERATOR -->
+        <div class="tool-box">
+            <h3>✨ Brand Name Generator</h3>
+            <input type="text" id="keyword" placeholder="Enter keyword">
+            <button onclick="generateBrand()">Generate Names</button>
+            <div id="brandResults"></div>
+        </div>
+
+        <!-- SOCIAL MEDIA KIT -->
+        <div class="tool-box">
+            <h3>📱 Social Media Kit</h3>
+            <button onclick="downloadFile('toolkits/social/instagram-posts.pdf')">Instagram Posts</button>
+            <button onclick="downloadFile('toolkits/social/story-template.pdf')">Story Templates</button>
+            <button onclick="downloadFile('toolkits/social/caption-ideas.pdf')">Caption Ideas</button>
+        </div>
+
+        <!-- BUSINESS ESSENTIALS -->
+        <div class="tool-box">
+            <h3>💼 Business Essentials</h3>
+            <button onclick="downloadFile('toolkits/business/invoice-template.pdf')">Invoice Template</button>
+            <button onclick="downloadFile('toolkits/business/pricing-calculator.xlsx')">Pricing Calculator</button>
+            <button onclick="downloadFile('toolkits/business/expense-tracker.xlsx')">Expense Tracker</button>
+        </div>
+
+      <!-- PACKAGING DESIGNS -->
+        <div class="tool-box">
+            <h3>📦 Packaging Designs</h3>
+            <button onclick="downloadFile('toolkits/packaging/box-design.pdf')">Box Design</button>
+            <button onclick="downloadFile('toolkits/packaging/label-template.pdf')">Label Template</button>
+            <button onclick="downloadFile('toolkits/packaging/thankyou-card.pdf')">Thank You Card</button>
+            <button onclick="downloadFile('toolkits/packaging/care-card.pdf')">Care Card</button>
+        </div>  
+
+        <button onclick="nextSlide()">Next</button>
+        <button onclick="prevSlide()">Back</button>
+    </section>
+
+    <!-- 4️⃣ PREMIUM -->
+    <section class="slide">
+        <h2>👑 Premium Membership - ₹199</h2>
+        <p>Get exclusive physical toolkits & advanced branding resources.</p>
+        <ul>
+            <li>Custom Stickers</li>
+            <li>Printed Packaging Labels</li>
+            <li>Business Cards</li>
+            <li>Premium Templates</li>
+        </ul>
+        <button>Upgrade Now</button>
+        <button onclick="prevSlide()">Back</button>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

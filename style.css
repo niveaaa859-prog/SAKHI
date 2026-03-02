@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Disable Scroll */
+body {
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* Slider Container */
+.slider-container {
+    display: flex;
+    width: 400vw;
+    transition: transform 0.8s ease-in-out;
+}
+
+/* Each Slide */
+.slide {
+    width: 100vw;
+    height: 100vh;
+    flex-shrink: 0;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Backgrounds with Fade */
+.slide:nth-child(1) {
+    background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),
+    url('images/adc.jpg');
+}
+
+.slide:nth-child(2) {
+    background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)),
+    url('images/ggh.jpg');
+}
+
+.slide:nth-child(3) {
+    background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+    url('images/rabits.jpg');
+}
+
+.slide:nth-child(4) {
+    background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+    url('images/nnn.jpg');
+}
+
+/* Title Font Change */
+.main-title {
+    font-family: 'Pacifico', cursive;
+    font-size: 65px;
+    color: #6f0cc0;
+}
+
+/* Section Headings */
+h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #c71585;
+}
+
+/* Inputs */
+input {
+    padding: 10px;
+    margin: 8px;
+    width: 250px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    margin: 8px;
+    border-radius: 25px;
+    border: none;
+    background: #e75480;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c71585;
+}
+
+/* Toolkit Boxes */
+.tool-box {
+    background: #fff0f5;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 500px;
+}
+
+/* Brand Results */
+#brandResults p {
+    margin: 5px;
+    font-weight: bold;
+}
